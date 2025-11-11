@@ -32,8 +32,6 @@ public class GUI {
     public final static Color TEXT_COLOR = Color.GRAY;
 
 
-    //Ok this is gonna get fucking annoying
-
     private static Pane pane1, pane2;
     private static Scene mainScene, addAssignmentScene;
     private static LineButton prevWeek, addAssigned, nextWeek;
